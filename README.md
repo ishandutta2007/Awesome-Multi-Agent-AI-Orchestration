@@ -51,9 +51,9 @@ The **Multi-Agent AI Orchestration** market is projected to reach **$47.1B by 20
 
 ## 🧩 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.*
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[n8n](https://github.com/n8n-io/n8n)** | [![n8n stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&label=Stars&color=white)](https://github.com/n8n-io/n8n/stargazers) **214,631** | Fair-code self-hosted workflow automation platform with visual LangChain multi-agent nodes, MCP triggers, and 400+ app integrations. |
 | **[Dify (Community Edition)](https://github.com/langgenius/dify)** | [![Dify stars](https://img.shields.io/github/stars/langgenius/dify?style=social&label=Stars&color=white)](https://github.com/langgenius/dify/stargazers) **163,322** | Self-hosted open-source visual workflow builder and agentic orchestration platform with built-in RAG, MCP support, and multi-model routing. |
